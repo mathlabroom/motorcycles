@@ -36,8 +36,8 @@ def git_push_backup(count):
         msg = f"自动备份: 累计新增 {count} 条资源并同步配置"
         subprocess.run(["git", "commit", "-m", msg], check=False)
         print("🔄 正在同步远程仓库状态...")
-        subprocess.run(["git", "pull", "origin", "main", "--rebase"], check=True)
-        subprocess.run(["git", "push", "origin", "main"], check=True)
+        subprocess.run(["git", "pull", "origin", "NEW-SITE", "--rebase"], check=True)
+        subprocess.run(["git", "push", "origin", "NEW-SITE"], check=True)
         print(f"🚀 [同步成功] 数据已推送至仓库")
     except Exception as e:
         print(f"⚠️ [同步跳过] 遇到冲突或网络问题: {e}")
