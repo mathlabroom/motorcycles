@@ -54,5 +54,5 @@ jobs:
           git commit -m "Auto commit: ${{ env.CURRENT_DATE }}" || echo "No changes to commit"
 
           # 3. 拉取最新的远程改动（防止冲突）并推送
-          git pull origin main --rebase
-          git push origin main
+          git pull origin NEW-SITE --rebase
+          git push origin NEW-SITE
