@@ -320,25 +320,7 @@ def convert_to_e2_bouquets(report_list=None):
 
 # --- 6. 新站配置独立加载函数 ---
 def load_config_new():
-    config_path = "config_new.json"
-    
-    default_config = {
-        "BASE_URL": "http://dpgc4.motorcycles/cn/home/web/",
-        "CATS": [
-            {"id": "20", "name": "国产自拍"},
-            {"id": "21", "name": "强奸乱伦"},
-            {"id": "22", "name": "男同女同"},
-            {"id": "23", "name": "重口味"},
-            {"id": "24", "name": "日本AV"},
-            {"id": "25", "name": "无码视频"},
-            {"id": "26", "name": "有码视频"},
-            {"id": "27", "name": "中文字幕"},
-            {"id": "28", "name": "欧美极品"},
-            {"id": "29", "name": "三级伦理"},
-            {"id": "30", "name": "动漫精品"}
-        ],
-        "STOP_DAYS_AGO": 1
-    }
+    config_path = "config_new.json" 
     
     if os.path.exists(config_path):
         try:
