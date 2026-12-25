@@ -19,6 +19,5 @@
         {"id": "34", "name": "卡通动漫"},
         {"id": "33", "name": "欧美性爱"}
     ],
-    "STOP_DAYS_AGO": 100000
+    "STOP_DAYS_AGO": 3
 }
-
